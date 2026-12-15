@@ -19,6 +19,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v1.3.0 | [`v1.3.0`](https://github.com/chainguard-actions/opt-nc-setup-duckdb-action/tree/v1.3.0) | [`7453ff9`](https://github.com/opt-nc/setup-duckdb-action/commit/7453ff946f4756125164b7bce614e5620cbaf9ba) | [`HARDENING.md`](https://github.com/chainguard-actions/opt-nc-setup-duckdb-action/blob/v1.3.0/HARDENING.md) |
 | v1.4.0 | [`v1.4.0`](https://github.com/chainguard-actions/opt-nc-setup-duckdb-action/tree/v1.4.0) | [`54e3e3f`](https://github.com/opt-nc/setup-duckdb-action/commit/54e3e3f0e82dc39f1a164a0e9485768c4016e299) | [`HARDENING.md`](https://github.com/chainguard-actions/opt-nc-setup-duckdb-action/blob/v1.4.0/HARDENING.md) |
 | v1.4.1 | [`v1.4.1`](https://github.com/chainguard-actions/opt-nc-setup-duckdb-action/tree/v1.4.1) | [`76d89e4`](https://github.com/opt-nc/setup-duckdb-action/commit/76d89e4ef9025ae2f2988885710d84cb67332601) | [`HARDENING.md`](https://github.com/chainguard-actions/opt-nc-setup-duckdb-action/blob/v1.4.1/HARDENING.md) |
+| v1.4.2 | [`v1.4.2`](https://github.com/chainguard-actions/opt-nc-setup-duckdb-action/tree/v1.4.2) | [`ea3af86`](https://github.com/opt-nc/setup-duckdb-action/commit/ea3af867232b881075fc35cb40be8802e2c219ff) | [`HARDENING.md`](https://github.com/chainguard-actions/opt-nc-setup-duckdb-action/blob/v1.4.2/HARDENING.md) |
 
 ## Privacy
 
